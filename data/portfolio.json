@@ -1,0 +1,255 @@
+{
+  "personal": {
+    "name": "Wasim Ansari",
+    "title": "Salesforce Developer",
+    "tagline": "3+ Years Building Scalable Salesforce Solutions",
+    "photo": "https://codewasim.github.io/portfolio/profilePhoto.jpg",
+    "email": "imailwsm@gmail.com",
+    "phone": "+91 7044133855",
+    "location": "Kolkata, India",
+    "linkedin": "https://www.linkedin.com/in/codewasim",
+    "linkedinDisplay": "linkedin.com/in/codewasim",
+    "github": "https://github.com/codewasim",
+    "githubDisplay": "github.com/codewasim",
+    "trailhead": "https://www.salesforce.com/trailblazer/wasim9",
+    "trailheadDisplay": "trailblazer/wasim9",
+    "resume": "#",
+    "summary": [
+      "A Salesforce Developer with 3+ years of experience and 9 certifications, specializing in Sales, Service, Experience Clouds. Expertise in Lightning Web Components (LWC), Apex, Flows, REST & SOAP API and Visualforce. Skilled in deployment using Change Sets, Flowsum and tools like JIRA, Confluence & Rally.",
+      "Adept at collaborating with teams, delivering innovative solutions, and following Salesforce best practices. Committed to leveraging emerging trends to provide tailored, efficient business solutions."
+    ]
+  },
+  "experience": [
+    {
+      "company": "TATA CONSULTANCY SERVICES",
+      "role": "System Engineer",
+      "duration": "Feb 2025 – Present",
+      "location": "Kolkata, IN | On-Site",
+      "tag": "Current",
+      "description": "Working for a US Based Healthcare equipment manufacturing company. Customizing their business requirements using Lightning Web Components. The project is based on Apttus CPQ streamlining the Sales process over Sales & Service Cloud.",
+      "responsibilities": [
+        "Customizing business requirements using Lightning Web Components for a US-based healthcare equipment manufacturer",
+        "Working on Apttus CPQ to streamline the Sales process over Sales & Service Cloud",
+        "Building and maintaining LWC, Aura, and Visualforce components for order processing"
+      ]
+    },
+    {
+      "company": "HEXAWARE TECHNOLOGIES",
+      "role": "Salesforce Developer",
+      "duration": "June 2022 – Feb 2025",
+      "location": "Bangaluru, IN | WFH",
+      "tag": "2+ Years",
+      "description": "Implemented Sales, Service & Community Cloud for clients using LWCs, Flows, & various other automations.",
+      "responsibilities": [
+        "Implemented Sales, Service & Community Cloud for clients using LWCs, Flows, and automations",
+        "Migrated a UK clinical company's legacy system to Salesforce using LWCs, triggers, batches, and managing Profiles and Permission Sets",
+        "Enhanced a US pharmaceutical company's system with automation and batch processing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Tata Consultancy Services",
+      "role": "Salesforce Developer",
+      "company": "US based Health Technology Manufacturer",
+      "duration": "March 2025 - Present",
+      "description": "Working on a US-based Health Technology Manufacturer's Salesforce platform — building integrations, custom order processing pages, and refactoring legacy Apex code.",
+      "tech": ["Salesforce", "Apex", "LWC", "SOQL", "JavaScript", "CSS", "Sales & Service Cloud", "Apttus CPQ", "REST API"],
+      "responsibilities": [
+        "Developed and maintained an integration syncing sales orders from Salesforce to an external fulfillment system",
+        "Built and supported custom order processing and maintenance pages using LWC, Aura, and Visualforce",
+        "Refactored legacy Apex code for modern API versions, improving test coverage and cutting deployment rollbacks by 60%",
+        "Mentored 3+ junior trainees on Salesforce development standards and best practices",
+        "Partnered with business analysts and stakeholders to translate requirements into scalable Salesforce technical solutions"
+      ],
+      "achievements": [
+        "Reduced data entry time by 45% through automated workflows",
+        "Improved system performance by 30% with optimized queries",
+        "Achieved 99.9% uptime with robust error handling",
+        "Successfully migrated 10,000+ customer records without data loss"
+      ],
+      "challenges": [
+        "Managing complex data relationships across multiple objects",
+        "Ensuring data integrity during large-scale migrations",
+        "Optimizing performance for large datasets",
+        "Implementing real-time validation without impacting user experience"
+      ]
+    },
+    {
+      "name": "Hexaware Technologies",
+      "role": "Salesforce Developer",
+      "company": "US Based Housing Authority",
+      "duration": "Feb 2024 - Feb 2025",
+      "description": "Designed and developed a robust integration platform connecting multiple enterprise systems using Salesforce APIs and third-party services.",
+      "tech": ["Salesforce", "REST API", "SOAP API", "Apex", "Integration Patterns"],
+      "responsibilities": [
+        "Architected REST and SOAP API integrations with external systems",
+        "Implemented real-time data synchronization using Platform Events",
+        "Created reusable integration components and error handling frameworks",
+        "Designed data transformation logic for seamless system communication",
+        "Established monitoring and logging mechanisms for integration health"
+      ],
+      "achievements": [
+        "Reduced data synchronization time by 70%",
+        "Improved system reliability to 99.95% uptime",
+        "Eliminated manual data entry processes for 5+ departments",
+        "Reduced integration maintenance time by 50%"
+      ],
+      "challenges": [
+        "Handling different data formats and structures across systems",
+        "Managing API rate limits and performance optimization",
+        "Ensuring data consistency during high-volume transactions",
+        "Implementing robust error recovery mechanisms"
+      ]
+    },
+    {
+      "name": "Hexaware Technologies",
+      "role": "Salesforce Developer",
+      "company": "UK based Healthcare",
+      "duration": "Sept 2023 - Feb 2024",
+      "description": "Designed and developed a robust integration platform connecting multiple enterprise systems using Salesforce APIs and third-party services for a UK-based healthcare client.",
+      "tech": ["Salesforce", "REST API", "SOAP API", "Apex", "Integration Patterns"],
+      "responsibilities": [
+        "Architected REST and SOAP API integrations with external systems",
+        "Implemented real-time data synchronization using Platform Events",
+        "Created reusable integration components and error handling frameworks",
+        "Designed data transformation logic for seamless system communication",
+        "Established monitoring and logging mechanisms for integration health"
+      ],
+      "achievements": [
+        "Reduced data synchronization time by 70%",
+        "Improved system reliability to 99.95% uptime",
+        "Eliminated manual data entry processes for 5+ departments",
+        "Reduced integration maintenance time by 50%"
+      ],
+      "challenges": [
+        "Handling different data formats and structures across systems",
+        "Managing API rate limits and performance optimization",
+        "Ensuring data consistency during high-volume transactions",
+        "Implementing robust error recovery mechanisms"
+      ]
+    },
+    {
+      "name": "Hexaware Technologies",
+      "role": "Jr. Salesforce Developer",
+      "company": "US based Pharmaceutical company",
+      "duration": "June 2022 - Sept 2023",
+      "description": "Built a comprehensive automated testing framework for Salesforce applications using Selenium and Apex Test classes.",
+      "tech": ["Selenium", "Apex Test", "CI/CD", "Jenkins", "Git", "Salesforce"],
+      "responsibilities": [
+        "Developed comprehensive test suites using Selenium WebDriver",
+        "Created Apex test classes with 95%+ code coverage",
+        "Implemented CI/CD pipelines using Jenkins for automated testing",
+        "Built reusable test data factories and utility methods",
+        "Established testing best practices and documentation"
+      ],
+      "achievements": [
+        "Reduced testing time by 60% through automation",
+        "Achieved 95%+ code coverage across all custom components",
+        "Eliminated 80% of production bugs through comprehensive testing",
+        "Reduced manual testing effort by 70%"
+      ],
+      "challenges": [
+        "Creating stable and reliable automated test scripts",
+        "Managing test data dependencies and cleanup",
+        "Handling dynamic elements and timing issues in Selenium",
+        "Ensuring tests run consistently across different environments"
+      ]
+    }
+  ],
+  "personalProjects": [
+    {
+      "name": "Currency Converter",
+      "description": "A simple currency converter application built with Lightning Web Components framework and a currency API. It allows users to convert amounts between different currencies quickly and easily.",
+      "tech": ["LWC", "Currency API", "Apex", "SOQL", "JavaScript"],
+      "link": "#",
+      "linkLabel": "View Demo"
+    },
+    {
+      "name": "Weather App",
+      "description": "A dynamic Weather App built using Lightning Web Components (LWC) that fetches real-time weather data using a third-party Weather API. It displays current temperature, conditions, and location-specific forecasts with a clean, responsive UI.",
+      "tech": ["LWC", "Salesforce", "API", "JS"],
+      "link": "#",
+      "linkLabel": "View Demo"
+    },
+    {
+      "name": "Zakaat Calculator",
+      "description": "A simple Zakaat Calculator app built using Lightning Web Components (LWC) that helps users calculate their annual Zakaat based on assets and liabilities. It provides an intuitive interface with real-time calculation and threshold checks.",
+      "tech": ["LWC", "Salesforce", "API", "JS"],
+      "link": "#",
+      "linkLabel": "View Demo"
+    },
+    {
+      "name": "Salesforce - Google Drive Integration",
+      "description": "Synchronize Salesforce data with Google Drive using Google Drive API and Salesforce REST API. Minimizes disk space usage and enhances data accessibility.",
+      "tech": ["Apex", "LWC", "Google Drive API"],
+      "link": "https://github.com/codewasim",
+      "linkLabel": "View Code"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Development",
+      "icon": "code",
+      "items": ["Apex", "Async Apex", "Lightning Web Components", "SOQL/SOSL", "Visualforce", "Apex Triggers", "Salesforce Integration"]
+    },
+    {
+      "category": "Platform",
+      "icon": "cloud",
+      "items": ["Salesforce Administration", "Sales Cloud", "Service Cloud", "Experience Cloud"]
+    },
+    {
+      "category": "Automation",
+      "icon": "settings",
+      "items": ["Flow Builder", "Process Builder"]
+    },
+    {
+      "category": "Integration & DevOps",
+      "icon": "link",
+      "items": ["Salesforce API", "REST API", "SOAP API", "Salesforce DX", "Git", "Jenkins"]
+    },
+    {
+      "category": "Data & AI",
+      "icon": "tools",
+      "items": ["Data Loader", "Data Cloud", "GitHub Copilot"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Science & Engineering",
+      "institution": "Anjuman Institute of Technology & Management",
+      "duration": "2018 – 2022",
+      "location": "Bhatkal, Karnataka",
+      "grade": "Specialized in Software Engineering"
+    },
+    {
+      "degree": "Higher Secondary School Certificate (HSC)",
+      "field": "Physics, Chemistry, Mathematics",
+      "institution": "Jagatdal Chashma I Rahamat High School",
+      "duration": "2017 – 2018",
+      "location": "Jagatdal, West Bengal",
+      "grade": "Science Stream"
+    },
+    {
+      "degree": "ICSE 10th",
+      "field": "Science, Mathematics, Computer Science & English",
+      "institution": "Authpur National Model Higher Secondary School",
+      "duration": "2004 – 2016",
+      "location": "Authpur, West Bengal",
+      "grade": "Schooling"
+    }
+  ],
+  "certifications": [
+    { "name": "Salesforce Certified Platform Administrator", "year": "Nov 2022", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/admin.png", "initials": "PA", "credentialUrl": "https://trailhead.salesforce.com/credentials/administratoroverview" },
+    { "name": "Salesforce Certified Platform App Builder", "year": "Dec 2022", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/platformAppBuilder.png", "initials": "AB", "credentialUrl": "https://trailhead.salesforce.com/credentials/platformappbuilder" },
+    { "name": "Salesforce Certified Platform Foundations", "year": "Jan 2023", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/Associate.png", "initials": "PF", "credentialUrl": "https://trailhead.salesforce.com/credentials/salesforce-platform-foundations" },
+    { "name": "Salesforce Certified JavaScript Developer", "year": "Jun 2023", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/JSI.png", "initials": "JS", "credentialUrl": "https://trailhead.salesforce.com/credentials/javascriptdeveloperi" },
+    { "name": "Salesforce Certified OmniStudio Developer", "year": "Feb 2024", "issuer": "Salesforce", "badge": "", "initials": "OD", "credentialUrl": "https://trailhead.salesforce.com/credentials/omnistudiodeveloper" },
+    { "name": "Salesforce Certified Platform Developer", "year": "Aug 2024", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/pdI.png", "initials": "PD", "credentialUrl": "https://trailhead.salesforce.com/credentials/platformdeveloperi" },
+    { "name": "Salesforce Certified AI Associate", "year": "Dec 2024", "issuer": "Salesforce", "badge": "https://codewasim.github.io/portfolio/AIassociate.png", "initials": "AI", "credentialUrl": "https://trailhead.salesforce.com/credentials/aiassociate" },
+    { "name": "Salesforce Certified Data Cloud Consultant", "year": "Jan 2025", "issuer": "Salesforce", "badge": "", "initials": "DCC", "credentialUrl": "https://trailhead.salesforce.com/credentials/data-cloud-consultant" },
+    { "name": "Salesforce Certified Agentforce Specialist", "year": "May 2025", "issuer": "Salesforce", "badge": "", "initials": "AS", "credentialUrl": "https://trailhead.salesforce.com/credentials/agentforce-specialist" },
+    { "name": "Salesforce Certified Platform Developer II", "year": "April 2026", "issuer": "Salesforce", "badge": "", "initials": "B2C", "credentialUrl": "https://trailhead.salesforce.com/credentials/b2c-commerce-developer" }
+  ]
+}
